@@ -1,6 +1,10 @@
 # ApiForge
 
-**A fast, native desktop API client — free, local-first, no account.**
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Rust](https://img.shields.io/badge/Rust-2021-orange.svg)](https://www.rust-lang.org)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+**A fast, native desktop API client — a free, local-first Postman alternative with no account.**
 Built in Rust with [egui/eframe](https://github.com/emilk/egui) and
 [shadcn-egui](https://crates.io/crates/shadcn-egui) components as a single binary: Postman-style
 API work without Electron, login walls, telemetry or paid tiers.
@@ -12,6 +16,27 @@ API work without Electron, login walls, telemetry or paid tiers.
 
 _A native Rust workspace: collections, request editor and response viewer in one window. More
 screenshots in [docs/MEDIA.md](docs/MEDIA.md)._
+
+## Quick start
+
+Build from source (Rust stable, single binary, nothing else to install):
+
+```bash
+cargo build --release
+./target/release/apiforge            # desktop GUI
+./target/release/apiforge --help     # headless CLI runner (collections, runner, reports)
+```
+
+Linux build deps (Debian/Ubuntu, typical): `pkg-config libxkbcommon-dev libx11-dev libxi-dev
+libxcursor-dev libxrandr-dev libgl1-mesa-dev` plus a working X11/Wayland GL session.
+
+Prebuilt Linux/macOS/Windows archives are produced by the
+[Release workflow](.github/workflows/release.yml) on `v*` tags — **no tagged release has been
+published yet**, so build from source for now.
+
+New here? Issues labelled
+[`good first issue`](https://github.com/Zer-0ne/apiforge/labels/good%20first%20issue) are scoped
+and newcomer-friendly; [CONTRIBUTING.md](CONTRIBUTING.md) explains the workflow.
 
 ## Why ApiForge
 - **Native & light**: Rust + egui, GPU-friendly immediate UI, no bundled browser.
@@ -170,15 +195,7 @@ SHA-256 of the canonical query string, PKCS#8 PEM private key).
 
 ## Install & Run
 
-Build from source (Rust stable):
-```bash
-cargo build --release
-./target/release/apiforge
-```
-Linux build deps (Debian/Ubuntu, typical): `pkg-config libxkbcommon-dev libx11-dev libxi-dev
-libxcursor-dev libxrandr-dev libgl1-mesa-dev` plus a working X11/Wayland GL session.
-
-Optional desktop launcher (Linux):
+See [Quick start](#quick-start) for the build-from-source path. Optional desktop launcher (Linux):
 ```bash
 install -m 755 target/release/apiforge ~/.local/bin/apiforge
 install -Dm 644 assets/icon.png ~/.local/share/icons/apiforge.png   # if present
