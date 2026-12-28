@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-2021-orange.svg)](https://www.rust-lang.org)
+[![Latest release](https://img.shields.io/github/v/release/Zer-0ne/apiforge?sort=semver)](https://github.com/Zer-0ne/apiforge/releases/latest)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **A fast, native desktop API client — a free, local-first Postman alternative with no account.**
@@ -19,6 +20,12 @@ screenshots in [docs/MEDIA.md](docs/MEDIA.md)._
 
 ## Quick start
 
+**Prebuilt builds** ([latest release](https://github.com/Zer-0ne/apiforge/releases/latest)):
+`apiforge-linux-x86_64.tar.gz` and `apiforge-windows-x86_64.zip` — each archive contains the
+binary, README and LICENSE. The same workflow builds `apiforge-macos-aarch64.tar.gz` on an
+`aarch64-apple-darwin` runner; if it is not attached to the latest release yet, build from source
+below.
+
 Build from source (Rust stable, single binary, nothing else to install):
 
 ```bash
@@ -29,10 +36,6 @@ cargo build --release
 
 Linux build deps (Debian/Ubuntu, typical): `pkg-config libxkbcommon-dev libx11-dev libxi-dev
 libxcursor-dev libxrandr-dev libgl1-mesa-dev` plus a working X11/Wayland GL session.
-
-Prebuilt Linux/macOS/Windows archives are produced by the
-[Release workflow](.github/workflows/release.yml) on `v*` tags — **no tagged release has been
-published yet**, so build from source for now.
 
 New here? Issues labelled
 [`good first issue`](https://github.com/Zer-0ne/apiforge/labels/good%20first%20issue) are scoped

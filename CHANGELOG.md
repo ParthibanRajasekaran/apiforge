@@ -3,7 +3,7 @@
 All notable changes to ApiForge are documented here. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/); versions follow [SemVer](https://semver.org/).
 
-## [0.1.0] — Unreleased / initial open-source release
+## [0.1.0] — 2026-12-28 (initial open-source release)
 
 ### Added (settings, workspace, responsive pass)
 - Settings: retry count/delay, history retention days, resolved-URL tooltip, data folder usage with clear downloads/history, About tab with project/release links.
